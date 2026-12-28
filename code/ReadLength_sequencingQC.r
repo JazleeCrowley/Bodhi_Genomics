@@ -1,5 +1,5 @@
 #build a table of read lengths and qc for ONT data
-read.csv("/Users/jazleecrowley/Git/Bodhi_Genomics/code/ONT_FirstAS_N50.csv", nrows = 3)
+read.csv("/Users/jazleecrowley/Git/Bodhi_Genomics/code/ONT_First&Second_N50.csv", nrows = 3)
 
 rm(list = ls())
 # ==========================================
@@ -12,7 +12,7 @@ library(gt)
 
 # 1. Import CSV
 qc_data <- read.csv(
-  "/Users/jazleecrowley/Git/Bodhi_Genomics/code/ONT_FirstAS_N50.csv",
+  "/Users/jazleecrowley/Git/Bodhi_Genomics/code/ONT_First&Second_N50.csv",
   check.names = FALSE
 )
 
@@ -99,7 +99,9 @@ n50_table <- qc_data %>%
 n50_table
 
 # 6. Export files
-gtsave(n50_table, "ONT_N50_QC.html")
-gtsave(n50_table, "ONT_N50_QC.png")
+gtsave(n50_table, "ONT_FirstandSecond_N50_QC.html")
+gtsave(n50_table, "ONT_FirstandSecond_N50_QC.png")
+
+
 
 
