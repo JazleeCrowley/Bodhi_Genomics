@@ -1,6 +1,6 @@
 Sample,Number of reads that mapped chloroplast,Ungapped lengths min ,Ungapped lengths max,Ungapped lengths mean,Ungapped lengths Std Dev
-CA1,848,53,4390,337.47,310.37
-T1,3720,41,6843,315.97,345.74
+T1,848,53,4390,337.47,310.37
+CA1,3720,41,6843,315.97,345.74
 K1,305,54,4553,833.6,848.9
 K20,54,52,5450,817.8,1001.9
 K68,381,58,6925,851.2,1066.8
